@@ -80,63 +80,80 @@ Git • GitHub • Docker • Vite • npm • ESLint • Prettier • Postman �
 
 ## 🚀 Featured Projects
 
-### 💬 MiniSocial
+### 📊 DevTrack — Full-Stack Job Application Tracker
 
-A social media application focused on interactive UI and frontend architecture.
+A full-stack application for managing the job search process, companies and applications.
 
-**React • JavaScript • REST API**
+**React • TypeScript • NestJS • PostgreSQL • Swagger**
 
-[![MiniSocial](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=MiniSocial-Frontend\&theme=radical)](https://github.com/Kirilko-frontend/MiniSocial-Frontend)
+* Track job applications and application history
+* Manage companies and recruitment information
+* Attach and manage resume files
+* Dashboard with application statistics
+* REST API with NestJS backend
+* PostgreSQL database
 
----
-
-### 💰 React Crypto App
-
-Cryptocurrency application with API integration and dynamic data.
-
-**React • JavaScript • REST API • Axios**
-
-[![Crypto App](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=react-crypto-app\&theme=radical)](https://github.com/Kirilko-frontend/react-crypto-app)
+[Frontend](https://github.com/Kirilko-frontend/devtrack-frontend) • [Backend](https://github.com/Kirilko-frontend/devtrack-backend)
 
 ---
 
-### 🖥️ Positivius
+### 🌐 Personal Portfolio
 
-Responsive landing page implemented from a Figma design.
+A personal portfolio built with React and TypeScript, focused on responsive UI, reusable components and interactive user experience.
 
-**HTML • CSS • JavaScript • Responsive Design**
+**React • TypeScript • SCSS Modules • i18next**
 
-[![Positivius](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=Positivius\&theme=radical)](https://github.com/Kirilko-frontend/Positivius)
+[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=Portfolio\&theme=radical)](https://github.com/Kirilko-frontend/Portfolio)
+
+[Live Demo](https://portfolio-chi-six-34.vercel.app/)
+
+---
+
+### 🚗 RentalCar
+
+A React application for browsing, filtering and viewing rental cars using external API data.
+
+**React • Redux Toolkit • React Router • Tailwind CSS • Axios**
+
+[![RentalCar](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=RentalCar\&theme=radical)](https://github.com/Kirilko-frontend/RentalCar)
 
 ---
 
 ### 🎮 DIVelopers JS Project
 
-Interactive JavaScript project created as part of a collaborative development team.
+A responsive JavaScript project developed collaboratively by a team of around five developers.
 
 **JavaScript • HTML • CSS • Git**
 
+* Responsive layouts for desktop, tablet and mobile
+* Team-based Git workflow
+* Collaborative frontend development
+
 [![DIVelopers](https://github-readme-stats.vercel.app/api/pin/?username=kulakaa073\&repo=DIVelopers-js-project\&theme=radical)](https://github.com/kulakaa073/DIVelopers-js-project)
+
+[Live Demo](https://kulakaa073.github.io/DIVelopers-js-project/)
 
 ---
 
-## 🧠 Currently Learning
+## 🎯 Current Focus
 
-```text
-Frontend
-████████████████████████████  React / Next.js / TypeScript
+Currently focused on becoming a stronger **Full-Stack Developer** by building applications that connect frontend, backend, APIs and databases.
 
-Backend
-██████████████████░░░░░░░░░░  Node.js / NestJS / Express
+### 🔭 Currently Building
 
-Databases
-███████████████░░░░░░░░░░░░░  PostgreSQL / MongoDB
+**DevTrack** — a full-stack job application tracker built with:
 
-DevOps
-██████████░░░░░░░░░░░░░░░░░░  Docker / CI/CD
-```
+`React` `TypeScript` `NestJS` `PostgreSQL` `Swagger`
 
-I'm currently focused on becoming a stronger **Full-Stack Developer** by building applications that connect frontend, backend, APIs and databases.
+The project is helping me deepen my understanding of:
+
+* REST API design
+* Backend architecture
+* Database modeling
+* Authentication and authorization
+* File handling
+* Frontend ↔ Backend integration
+* Application architecture
 
 ---
 
@@ -162,7 +179,7 @@ I'm currently focused on becoming a stronger **Full-Stack Developer** by buildin
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Activity
 
 [![Kyrylo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kirilko-frontend\&theme=react-dark)](https://github.com/Kirilko-frontend)
 
@@ -177,6 +194,7 @@ I'm currently focused on becoming a stronger **Full-Stack Developer** by buildin
 * ⚡ Performance optimization
 * 🧩 Reusable and maintainable architecture
 * 🧪 Automated testing
+* 🐳 Docker and CI/CD
 * 🚀 Learning new technologies
 
 ---
@@ -191,4 +209,4 @@ I'm currently focused on becoming a stronger **Full-Stack Developer** by buildin
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Kirilko-frontend\&color=blueviolet\&style=for-the-badge)
 
-⭐️ **Always learning. Always building. Moving towards Full-Stack.**
+⭐️ **Always learning. Always building. Growing from Frontend towards Full-Stack.**
