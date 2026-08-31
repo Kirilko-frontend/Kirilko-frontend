@@ -157,33 +157,7 @@ The project is helping me deepen my understanding of:
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Kirilko-frontend&show_icons=true&theme=radical" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kirilko-frontend&layout=compact&theme=radical" />
-
-</p>
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Kirilko-frontend&theme=radical&hide_border=false" />
-
-</p>
-
----
-
-## 📈 Contribution Activity
-
-[![Kyrylo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kirilko-frontend\&theme=react-dark)](https://github.com/Kirilko-frontend)
-
----
 
 ## 🎯 What I'm Interested In
 
