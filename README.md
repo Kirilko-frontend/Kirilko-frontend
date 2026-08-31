@@ -1,48 +1,54 @@
-# Hi there! 👋 I'm Kyrylo
+![header](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=180\&section=header\&text=Hi+there!+I'm+Kyrylo\&fontSize=35\&animation=fadeIn\&fontAlignY=35)
 
-### Frontend Developer → Full-Stack Developer
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22\&duration=4000\&color=F75C7E\&vCenter=true\&lines=Frontend+Developer;Aspiring+Full-Stack+Developer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+NestJS;Always+learning+%26+building)](https://git.io/typing-svg)
 
-I'm a **Frontend Developer with commercial experience** building modern web applications with JavaScript, TypeScript and React.
+💻 I'm a **Frontend Developer** with commercial experience building modern web applications.
 
-My main experience is in frontend development, but I'm actively expanding into **backend development and full-stack engineering**. I enjoy understanding how applications work end-to-end — from UI and state management to APIs, databases and server-side logic.
+🚀 Currently expanding my expertise into **backend development and full-stack engineering**.
 
-* 💻 Commercial experience in **Frontend Development**
-* ⚛️ React, Next.js, TypeScript & JavaScript
-* 🔌 REST APIs & WebSockets
-* 🖥️ Node.js, Express.js & NestJS
-* 🗄️ PostgreSQL & MongoDB
-* 🧪 Jest & React Testing Library
-* 🐳 Docker & Git
-* 🎨 Figma → responsive & accessible interfaces
-* 🚀 Currently focused on growing into **Full-Stack Development**
+⚛️ I enjoy building reusable UI components, integrating APIs, optimizing performance and creating interactive user experiences.
+
+🧠 My goal is to understand applications **end-to-end** — from frontend interfaces to APIs, databases and server-side architecture.
 
 ---
 
 ## 🛠 Tech Stack
 
-### Frontend
+### 🎨 Frontend
 
-JavaScript • TypeScript • React • Next.js • SolidJS • Redux
-HTML5 • CSS3 • SCSS • CSS Modules • Tailwind CSS
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![SolidJS](https://img.shields.io/badge/SolidJS-2C4F7C?style=for-the-badge\&logo=solid\&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge\&logo=redux\&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![Sass](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge\&logo=sass\&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
 
-### Backend
+### ⚙️ Backend
 
-Node.js • Express.js • NestJS
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
+
 REST API • WebSocket • Axios • Swagger
 
-### Databases
+### 🗄️ Databases
 
-PostgreSQL • MongoDB
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
 
-### Tools
+### 🧪 Testing
 
-Git • GitHub • Docker • Vite • npm
-ESLint • Prettier • Postman • Figma • Photoshop
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge\&logo=jest\&logoColor=white)
 
-### Testing
+Jest • React Testing Library • Unit Testing • Integration Testing
 
-Jest • React Testing Library
-Unit Testing • Integration Testing
+### 🔧 Tools
+
+Git • GitHub • Docker • Vite • npm • ESLint • Prettier • Postman • Figma
 
 ---
 
@@ -52,97 +58,126 @@ Unit Testing • Integration Testing
 
 **Sep 2025 – Mar 2026**
 
-* Built **40+ interfaces** from Figma using TypeScript and SolidJS
-* Created around **20 reusable UI components and layouts**
-* Reduced data loading time from **~7s to ~3s**
-* Developed approximately **70% of mini-games**
-* Integrated real-time data using **WebSockets**
-* Debugged and eliminated UI freezes during interactive features
-* Improved maintainability by reducing duplication and centralizing shared utilities
+* 🚀 Delivered **50%+ of 40+ interfaces** from Figma using TypeScript and SolidJS
+* 🧩 Created around **20 reusable UI components** and layouts
+* ⚡ Reduced data loading time from **~7s to ~3s (57%)**
+* 🎮 Delivered approximately **70% of mini-games**
+* 🔌 Integrated real-time application data using **WebSockets**
+* 🐛 Debugged and eliminated UI freezes during interactive features
+* 🧹 Improved maintainability by reducing code duplication and centralizing shared utilities
 
 ### Frontend Developer — Freelance
 
 **May 2025 – Dec 2025**
 
-* Delivered approximately **100 websites** from Figma and PSD designs
-* Built responsive interfaces using JavaScript, HTML5 and CSS3
-* Reduced website loading time from **~7s to ~2s**
-* Implemented **100+ custom UI features**
-* Created reusable UI blocks for desktop, tablet and mobile
+* 🎨 Delivered approximately **100 websites** from Figma and PSD designs
+* 📱 Built responsive interfaces for desktop, tablet and mobile
+* ⚡ Reduced website loading time from **~7s to ~2s (71%)**
+* 🧩 Implemented **100+ custom UI features**
+* ♻️ Created reusable UI blocks and components
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-### 🎯 Full-Stack Projects
+### 💬 MiniSocial
 
-I'm currently focusing on building projects that cover the **full application lifecycle** — frontend, backend, APIs and databases.
-
-**Frontend:** React • Next.js • TypeScript
-**Backend:** Node.js • Express • NestJS
-**Database:** PostgreSQL • MongoDB
-**Communication:** REST API • WebSocket
-
----
-
-### 📱 MiniSocial
-
-Social media application focused on frontend architecture, API integration and interactive UI.
+A social media application focused on interactive UI and frontend architecture.
 
 **React • JavaScript • REST API**
 
-[View Repository](https://github.com/Kirilko-frontend/MiniSocial-Frontend)
+[![MiniSocial](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=MiniSocial-Frontend\&theme=radical)](https://github.com/Kirilko-frontend/MiniSocial-Frontend)
 
 ---
 
 ### 💰 React Crypto App
 
-Dynamic cryptocurrency application working with external APIs and real-time data.
+Cryptocurrency application with API integration and dynamic data.
 
 **React • JavaScript • REST API • Axios**
 
-[View Repository](https://github.com/Kirilko-frontend/react-crypto-app)
+[![Crypto App](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=react-crypto-app\&theme=radical)](https://github.com/Kirilko-frontend/react-crypto-app)
 
 ---
 
-### 🎨 Positivius
+### 🖥️ Positivius
 
-Responsive website implemented from a design with attention to reusable UI and responsive layouts.
+Responsive landing page implemented from a Figma design.
 
 **HTML • CSS • JavaScript • Responsive Design**
 
-[View Repository](https://github.com/Kirilko-frontend/Positivius)
+[![Positivius](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=Positivius\&theme=radical)](https://github.com/Kirilko-frontend/Positivius)
+
+---
+
+### 🎮 DIVelopers JS Project
+
+Interactive JavaScript project created as part of a collaborative development team.
+
+**JavaScript • HTML • CSS • Git**
+
+[![DIVelopers](https://github-readme-stats.vercel.app/api/pin/?username=kulakaa073\&repo=DIVelopers-js-project\&theme=radical)](https://github.com/kulakaa073/DIVelopers-js-project)
 
 ---
 
 ## 🧠 Currently Learning
 
-I'm actively working on expanding my backend knowledge and becoming a stronger full-stack developer.
+```text
+Frontend
+████████████████████████████  React / Next.js / TypeScript
 
-* Node.js & NestJS
-* REST API design
-* PostgreSQL & database modeling
-* Authentication & authorization
-* Backend architecture
-* Docker
-* Testing backend applications
-* Building complete full-stack applications
+Backend
+██████████████████░░░░░░░░░░  Node.js / NestJS / Express
 
----
+Databases
+███████████████░░░░░░░░░░░░░  PostgreSQL / MongoDB
 
-## 🎯 My Goal
+DevOps
+██████████░░░░░░░░░░░░░░░░░░  Docker / CI/CD
+```
 
-My goal is to grow from a **Frontend Developer into a Full-Stack Developer**, combining strong UI engineering skills with solid backend and system development knowledge.
-
-I believe understanding both sides of an application makes me a better engineer — not only because I can build more, but because I can better understand how the entire system works.
+I'm currently focused on becoming a stronger **Full-Stack Developer** by building applications that connect frontend, backend, APIs and databases.
 
 ---
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kirilko-frontend\&show_icons=true\&theme=radical)
+<p align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kirilko-frontend\&layout=compact\&theme=radical)
+<img src="https://github-readme-stats.vercel.app/api?username=Kirilko-frontend&show_icons=true&theme=radical" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kirilko-frontend&layout=compact&theme=radical" />
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Kirilko-frontend&theme=radical&hide_border=false" />
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+[![Kyrylo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Kirilko-frontend\&theme=react-dark)](https://github.com/Kirilko-frontend)
+
+---
+
+## 🎯 What I'm Interested In
+
+* ⚛️ Modern frontend architecture
+* 🖥️ Full-stack web development
+* 🔌 API design and integrations
+* 🗄️ Databases and data modeling
+* ⚡ Performance optimization
+* 🧩 Reusable and maintainable architecture
+* 🧪 Automated testing
+* 🚀 Learning new technologies
 
 ---
 
@@ -154,4 +189,6 @@ I believe understanding both sides of an application makes me a better engineer 
 
 ---
 
-⭐ Always learning. Always building. Moving towards Full-Stack.
+![Profile Views](https://komarev.com/ghpvc/?username=Kirilko-frontend\&color=blueviolet\&style=for-the-badge)
+
+⭐️ **Always learning. Always building. Moving towards Full-Stack.**
