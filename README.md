@@ -94,6 +94,7 @@ A full-stack application for managing the job search process, companies and appl
 * PostgreSQL database
 
 [Live demo](https://devtrack-frontend-e0ru.onrender.com)
+
 [Frontend](https://github.com/Kirilko-frontend/devtrack-frontend) • [Backend](https://github.com/Kirilko-frontend/devtrack-backend)
 
 ---
