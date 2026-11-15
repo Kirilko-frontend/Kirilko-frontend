@@ -1,6 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=180\&section=header\&text=Hi+there!+I'm+Kyrylo\&fontSize=35\&animation=fadeIn\&fontAlignY=35)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22\&duration=4000\&color=F75C7E\&vCenter=true\&lines=Frontend+Developer;Aspiring+Full-Stack+Developer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+NestJS;Always+learning+%26+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?size=22\&duration=4000\&color=F75C7E\&vCenter=true\&lines=Frontend+Developer;Aspiring+Full-Stack+Developer;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+NestJS+%7C+Docker;Always+learning+%26+building)](https://git.io/typing-svg)
 
 💻 I'm a **Frontend Developer** with commercial experience building modern web applications.
 
@@ -8,7 +8,7 @@
 
 ⚛️ I enjoy building reusable UI components, integrating APIs, optimizing performance and creating interactive user experiences.
 
-🧠 My goal is to understand applications **end-to-end** — from frontend interfaces to APIs, databases and server-side architecture.
+🧠 My goal is to understand applications **end-to-end** — from frontend interfaces to APIs, databases, containers and deployment.
 
 ---
 
@@ -32,13 +32,23 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge\&logo=nestjs\&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge\&logo=prisma\&logoColor=white)
 
-REST API • WebSocket • Axios • Swagger
+REST API • JWT Auth • WebSocket • Axios • Swagger
 
 ### 🗄️ Databases
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge\&logo=postgresql\&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
+
+### 🐳 DevOps & Deployment
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge\&logo=nginx\&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge\&logo=render\&logoColor=black)
+
+Multi-stage builds • Docker volumes & networks • Health checks • Hot-reload dev environment • Cloud deployment
 
 ### 🧪 Testing
 
@@ -48,7 +58,7 @@ Jest • React Testing Library • Unit Testing • Integration Testing
 
 ### 🔧 Tools
 
-Git • GitHub • Docker • Vite • npm • ESLint • Prettier • Postman • Figma
+Git • GitHub • Docker • Vite • npm • ESLint • Prettier • Postman • Figma • pgAdmin
 
 ---
 
@@ -82,20 +92,39 @@ Git • GitHub • Docker • Vite • npm • ESLint • Prettier • Postman �
 
 ### 📊 DevTrack — Full-Stack Job Application Tracker
 
-A full-stack application for managing the job search process, companies and applications.
+A full-stack application for managing the job search process: companies, vacancies, interviews and resumes. Containerized with Docker and deployed to the cloud.
 
-**React • TypeScript • NestJS • PostgreSQL • Swagger**
+**React • TypeScript • NestJS • PostgreSQL • Prisma • Docker • Swagger**
 
-* Track job applications and application history
-* Manage companies and recruitment information
+* Track vacancies with statuses and status history
+* Manage companies and schedule interviews
 * Attach and manage resume files
 * Dashboard with application statistics
-* REST API with NestJS backend
-* PostgreSQL database
+* Cookie-based JWT authentication with per-user data isolation
+* REST API documented with Swagger
+* Runs with one command via Docker Compose (PostgreSQL, backend, frontend)
+* Deployed on Render (Docker web service, managed PostgreSQL, static frontend)
 
 [Live demo](https://devtrack-frontend-e0ru.onrender.com)
 
-[Frontend](https://github.com/Kirilko-frontend/devtrack-frontend) • [Backend](https://github.com/Kirilko-frontend/devtrack-backend)
+[Frontend](https://github.com/Kirilko-frontend/devtrack-frontend) • [Backend](https://github.com/Kirilko-frontend/devtrack-backend) • [Docker setup](https://github.com/Kirilko-frontend/devtrack)
+
+---
+
+### 🐳 DevTrack Docker Setup
+
+Infrastructure repository that runs the whole DevTrack stack locally with a single command.
+
+**Docker • Docker Compose • PostgreSQL • Nginx • Prisma Migrations**
+
+* Multi-stage Dockerfiles for the NestJS backend and the React frontend (nginx serves the static build)
+* Compose stack with PostgreSQL health check, one-off migration service and ordered startup
+* Named volumes for database data and uploaded files
+* Backend runs as a non-root user and exposes a `/health` endpoint used by a container health check
+* Separate development stack with hot reload for both frontend and backend
+* Environment variables kept out of images and out of Git (`.env.example` as a template)
+
+[Repository](https://github.com/Kirilko-frontend/devtrack)
 
 ---
 
@@ -139,27 +168,25 @@ A responsive JavaScript project developed collaboratively by a team of around fi
 
 ## 🎯 Current Focus
 
-Currently focused on becoming a stronger **Full-Stack Developer** by building applications that connect frontend, backend, APIs and databases.
+Currently focused on becoming a stronger **Full-Stack Developer** by building applications that connect frontend, backend, APIs, databases and deployment.
 
 ### 🔭 Currently Building
 
 **DevTrack** — a full-stack job application tracker built with:
 
-`React` `TypeScript` `NestJS` `PostgreSQL` `Swagger`
+`React` `TypeScript` `NestJS` `PostgreSQL` `Prisma` `Docker` `Swagger`
 
 The project is helping me deepen my understanding of:
 
 * REST API design
 * Backend architecture
-* Database modeling
+* Database modeling and migrations
 * Authentication and authorization
 * File handling
 * Frontend ↔ Backend integration
-* Application architecture
+* Containerization and cloud deployment
 
 ---
-
-
 
 ## 🎯 What I'm Interested In
 
@@ -170,7 +197,7 @@ The project is helping me deepen my understanding of:
 * ⚡ Performance optimization
 * 🧩 Reusable and maintainable architecture
 * 🧪 Automated testing
-* 🐳 Docker and CI/CD
+* 🐳 Docker and CI/CD (next up: GitHub Actions)
 * 🚀 Learning new technologies
 
 ---
