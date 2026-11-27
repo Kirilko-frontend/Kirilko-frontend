@@ -136,7 +136,7 @@ A personal portfolio built with React and TypeScript, focused on responsive UI, 
 
 [![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=Kirilko-frontend\&repo=Portfolio\&theme=radical)](https://github.com/Kirilko-frontend/Portfolio)
 
-[Live Demo](https://portfolio-chi-six-34.vercel.app/)
+[Live Demo](https://www.kyrylokakulia.com/)
 
 ---
 
